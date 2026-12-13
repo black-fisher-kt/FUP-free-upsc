@@ -3,65 +3,99 @@
     "path": "/",
     "title": "Free UPSC Preparation Resources | FUP",
     "description": "Free UPSC preparation resources with curated video playlists, NCERT guidance, newspaper strategy and practical study notes to help aspirants build a routine.",
-    "kind": "website"
+    "kind": "website",
+    "keywords": "free UPSC preparation, UPSC CSE 2027, UPSC study resources, NCERT for UPSC, UPSC video playlists, UPSC current affairs, FUP"
   },
   {
     "path": "/about/",
     "title": "About FUP | Free UPSC Preparation",
     "description": "Meet FUP, a free UPSC preparation companion with curated study resources, practical guidance and a calmer way to build a consistent civil services routine.",
-    "kind": "page"
+    "kind": "page",
+    "keywords": "about FUP, free UPSC preparation companion, UPSC self study resources, civil services preparation guide"
   },
   {
     "path": "/watchlist/",
     "title": "UPSC Video Playlists | FUP Watchlist",
     "description": "Explore free UPSC video playlists for General Studies, current affairs, NCERT foundation and optional subjects, organized by topic for focused self-study.",
-    "kind": "page"
+    "kind": "page",
+    "keywords": "UPSC free video playlists, UPSC GS YouTube playlists, NCERT UPSC videos, UPSC optional playlists, UPSC current affairs videos"
   },
   {
     "path": "/blog/",
     "title": "UPSC Preparation Journal | FUP",
     "description": "Read practical UPSC preparation guides on study routines, NCERT books, newspaper reading and current affairs, with clear steps for steady self-study today.",
-    "kind": "page"
+    "kind": "page",
+    "keywords": "UPSC preparation blog, UPSC journal, UPSC 2027 strategy, UPSC current affairs notes, NCERT reading order, CSAT guide"
   },
   {
     "path": "/privacy/",
     "title": "Privacy Policy | FUP Free UPSC Preparation",
     "description": "Learn what information FUP handles when you browse or contact us, how messages are used, what we do not collect, and how to ask questions about privacy.",
-    "kind": "page"
+    "kind": "page",
+    "keywords": "FUP privacy policy, freeupsc.online privacy"
+  },
+  {
+    "path": "/blog/high-seas-treaty-bbnj-india-ratification-upsc-2027/",
+    "title": "High Seas Treaty (BBNJ) & India | UPSC 2027",
+    "description": "Understand India’s December 2026 ratification of the High Seas Treaty (BBNJ Agreement) for UPSC 2027: UNCLOS implementing agreement, ABNJ, 4 pillars and MoES role.",
+    "kind": "blogPosting",
+    "datePublished": "2026-12-13",
+    "keywords": "High Seas Treaty BBNJ UPSC, India BBNJ ratification December 2026, Biodiversity Beyond National Jurisdiction, UNCLOS implementing agreement, ABNJ Marine Protected Areas, Ministry of Earth Sciences BBNJ, UPSC Prelims 2027 environment"
+  },
+  {
+    "path": "/blog/upsc-2027-prelims-5-month-strategy/",
+    "title": "UPSC CSE 2027 Prelims Strategy & Dates | FUP",
+    "description": "Prepare for UPSC Prelims 2027 (23 May 2027) with a 5-month study plan, official UPSC CSE 2027 notification dates, high-yield GS priorities, CSAT tips and PYQ revision.",
+    "kind": "blogPosting",
+    "datePublished": "2026-12-13",
+    "keywords": "UPSC CSE 2027 notification date, UPSC Prelims 2027 strategy, 5 months strategy for UPSC Prelims 2027, UPSC calendar 2027, CSAT preparation UPSC 2027, UPSC Prelims 23 May 2027, free UPSC preparation"
+  },
+  {
+    "path": "/blog/cop31-antalya-summit-outcomes-upsc-2027/",
+    "title": "COP31 Antalya Outcomes & India’s Stand | UPSC",
+    "description": "Understand COP31 Antalya outcomes for UPSC 2027: why the Antalya Pact stalled, Rule 16 deferral to COP32 Addis Ababa, climate finance debates and India’s CBDR-RC stand.",
+    "kind": "blogPosting",
+    "datePublished": "2026-12-13",
+    "keywords": "COP31 Antalya outcomes UPSC, COP31 climate summit 2026 India, Antalya Pact UNFCCC Rule 16, COP32 Addis Ababa 2027, India CBDR-RC climate diplomacy, UPSC current affairs December 2026, GS Paper 3 environment"
   },
   {
     "path": "/blog/calm-way-to-begin/",
     "title": "Start UPSC Preparation Calmly | FUP Journal",
     "description": "Begin UPSC preparation with a manageable routine, one reliable source at a time, revision and progress checks that keep the long syllabus in perspective.",
     "kind": "blogPosting",
-    "datePublished": "2026-09-27"
+    "datePublished": "2026-09-27",
+    "keywords": "how to start UPSC preparation, UPSC beginner routine, UPSC self study plan, UPSC syllabus strategy"
   },
   {
     "path": "/blog/read-newspaper-for-upsc/",
     "title": "How to Read a Newspaper for UPSC | FUP",
     "description": "Read the newspaper for UPSC by extracting issues, arguments and examples, linking news to static topics, and revising concise notes each week for better recall.",
     "kind": "blogPosting",
-    "datePublished": "2026-09-27"
+    "datePublished": "2026-09-27",
+    "keywords": "how to read newspaper for UPSC, The Hindu UPSC notes, Indian Express UPSC strategy, UPSC editorial notes"
   },
   {
     "path": "/blog/upsc-2027-free-preparation/",
     "title": "Free UPSC 2027 Preparation: Step-by-Step",
     "description": "Start UPSC 2027 preparation with a clear syllabus check, free core resources, a weekly plan, regular revision and a routine you can sustain through busy days.",
     "kind": "blogPosting",
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "keywords": "free UPSC 2027 preparation, UPSC 2027 beginner guide, UPSC free study plan, UPSC self study"
   },
   {
     "path": "/blog/ncert-reading-list/",
     "title": "NCERT for UPSC: Books and Reading Order",
     "description": "Choose NCERT books for UPSC with a subject-wise reading order, practical first-pass goals, focused notes and revision without collecting too many resources.",
     "kind": "blogPosting",
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "keywords": "NCERT books for UPSC, NCERT reading order UPSC, Class 6 to 12 NCERT UPSC list, UPSC foundation books"
   },
   {
     "path": "/blog/upsc-current-affairs-system/",
     "title": "UPSC Current Affairs: Daily, Weekly, Monthly",
     "description": "Build a UPSC current-affairs routine with daily reading, weekly notes review, monthly consolidation and links to the static syllabus and answer practice.",
     "kind": "blogPosting",
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "keywords": "UPSC current affairs strategy, daily weekly monthly current affairs UPSC, UPSC current affairs notes"
   }
 ]

@@ -43,8 +43,21 @@ async function loadManualArticles() {
   return exports.articles
 }
 
+const MONTHS = {
+  jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5,
+  jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11,
+}
+
 function dateValue(value) {
-  const timestamp = Date.parse(value)
+  const raw = String(value || '').trim()
+  const iso = /^(\d{4})-(\d{2})-(\d{2})$/.exec(raw)
+  if (iso) return Date.UTC(Number(iso[1]), Number(iso[2]) - 1, Number(iso[3]))
+  const dmy = /^(\d{1,2})\s+([A-Za-z]{3,9})\s+(\d{4})$/.exec(raw)
+  if (dmy) {
+    const month = MONTHS[dmy[2].slice(0, 3).toLowerCase()]
+    if (month !== undefined) return Date.UTC(Number(dmy[3]), month, Number(dmy[1]))
+  }
+  const timestamp = Date.parse(raw)
   return Number.isNaN(timestamp) ? 0 : timestamp
 }
 

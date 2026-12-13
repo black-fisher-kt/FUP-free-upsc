@@ -49,6 +49,7 @@ function structuredData(page) {
     }
   }
   if (page.kind === 'blogPosting') {
+    const keywords = Array.isArray(page.keywords) ? page.keywords.join(', ') : page.keywords
     return {
       '@context': 'https://schema.org',
       '@type': 'BlogPosting',
@@ -60,6 +61,7 @@ function structuredData(page) {
       author: { '@type': 'Organization', name: 'FUP' },
       publisher: { '@type': 'Organization', name: 'FUP', url: `${baseUrl}/` },
       image: imageUrl,
+      ...(keywords ? { keywords } : {}),
     }
   }
   return null
@@ -67,8 +69,10 @@ function structuredData(page) {
 
 function withSeo(templateHtml, page) {
   const canonicalUrl = `${baseUrl}${page.path}`
+  const keywords = Array.isArray(page.keywords) ? page.keywords.join(', ') : page.keywords
   let html = templateHtml.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeAttribute(page.title)}</title>`)
   html = setMeta(html, 'name', 'description', page.description)
+  if (keywords) html = setMeta(html, 'name', 'keywords', keywords)
   html = setMeta(html, 'property', 'og:type', page.kind === 'blogPosting' ? 'article' : 'website')
   html = setMeta(html, 'property', 'og:url', canonicalUrl)
   html = setMeta(html, 'property', 'og:site_name', 'FUP | Free UPSC Preparation')

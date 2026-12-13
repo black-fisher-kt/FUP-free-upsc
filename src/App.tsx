@@ -162,6 +162,22 @@ function Watchlist() {
     </section>
   </>
 }
+const MONTHS: Record<string, number> = {
+  jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5,
+  jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11,
+}
+function journalTimestamp(entry: Article | DailyBlogPost): number {
+  const raw = 'publishedAt' in entry && entry.publishedAt ? entry.publishedAt : entry.date
+  const iso = /^(\d{4})-(\d{2})-(\d{2})$/.exec(raw.trim())
+  if (iso) return Date.UTC(Number(iso[1]), Number(iso[2]) - 1, Number(iso[3]))
+  const dmy = /^(\d{1,2})\s+([A-Za-z]{3,9})\s+(\d{4})$/.exec(raw.trim())
+  if (dmy) {
+    const month = MONTHS[dmy[2].slice(0, 3).toLowerCase()]
+    if (month !== undefined) return Date.UTC(Number(dmy[3]), month, Number(dmy[1]))
+  }
+  const parsed = Date.parse(raw)
+  return Number.isNaN(parsed) ? 0 : parsed
+}
 function Blog({ navigate }: { navigate: (path: string) => void }) {
   const [filter, setFilter] = useState('All')
   const [dailyPosts, setDailyPosts] = useState<DailyBlogPost[]>([])
@@ -179,7 +195,9 @@ function Blog({ navigate }: { navigate: (path: string) => void }) {
       .catch(error => console.error('Unable to load daily blog posts', error))
     return () => { active = false }
   }, [])
-  const entries: (Article | DailyBlogPost)[] = [...dailyPosts, ...articles]
+  const entries: (Article | DailyBlogPost)[] = [...dailyPosts, ...articles].sort(
+    (a, b) => journalTimestamp(b) - journalTimestamp(a),
+  )
   const categories = ['All', ...new Set(entries.map(article => article.category))]
   const filtered = filter === 'All' ? entries : entries.filter(article => article.category === filter)
   return <>
